@@ -1,5 +1,3 @@
-# Installation
-
 This help file outlines which software you can use to access EconData.
 
 
