@@ -8,7 +8,7 @@ This wiki guides you on what data we provide in EconData, and how to access it. 
 
 ## Automatable Data
 
-You can [download](./Installation) data from a variety of public data sources into a variety of data formats and auto-update such data using the [EconData R package](https://github.com/coderaanalytics/econdatar). To enable real-time forecast comparisons and model evaluation, the platform provides historical vintages of all curated data.
+You can [download](./1.-Installation) data from a variety of public data sources into a variety of data formats and auto-update such data using the [EconData R package](https://github.com/coderaanalytics/econdatar). To enable real-time forecast comparisons and model evaluation, the platform provides historical vintages of all curated data.
 
 ## Automatable Workflows
 
