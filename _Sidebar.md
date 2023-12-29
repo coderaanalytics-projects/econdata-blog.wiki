@@ -11,11 +11,11 @@
     6. [Trade](./4.6.-StatsSA:-Trade)
     7. [Human Capital](./4.7.-StatsSA:-Human-Capital)
 5. Public Accounting
-    1. [SARB](./5.1.-Public-Accounting:-SARB)
-    2. [StatsSA](./5.2.-Public-Accounting:-StatsSA)
+    1. [SARB](./5.2.-Public-Accounting:-SARB)
+    2. [StatsSA](./5.3.-Public-Accounting:-StatsSA)
 6. South African Reserve Bank (SARB)
-    1. [Banking Sector Data](./6.1.SARB:-Banking-Sector-Data)
+    1. [Banking Sector Data](./6.1.-Banking-Sector-Data)
     2. [Indicators](./6.2.-SARB:-Indicators)
     3. [Rates](./6.3.-SARB:-Rates)
 7. ASISA
-    1. [Collective Investment Schemes](./7.1.-ASISA:-CIS)
+    1. [Collective Investment Schemes](./7.1.-ASISA:-Collective-Investment-Schemes)
