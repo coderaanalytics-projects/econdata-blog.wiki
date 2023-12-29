@@ -40,4 +40,4 @@ qlfs_raw <- read_econdata(id        = "QLFS",
 str(qlfs_raw)
 ```
 
-You thus need to use an ID when calling the data. We outline the IDs in [Available Data](./Available%20Data).
+You thus need to use an ID when calling the data. We outline the IDs in [Available Data](./2.-Available-Data).
