@@ -18,4 +18,4 @@
     2. [Indicators](./6.2.-SARB:-Indicators)
     3. [Rates](./6.3.-SARB:-Rates)
 7. ASISA
-    1. [Collective Investment Schemes](./7.1.-ASISA:-Collective-Investment-Schemes)
+    1. [Collective Investment Schemes](./7.1.-ASISA:-CIS)
